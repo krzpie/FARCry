@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FARCry — Foundations & Applications of Resource‑Restricted Cryptography</title>
+  <meta name="description" content="FARCry (ICT25‑081): Foundations & Applications of Resource‑Restricted Cryptography. Joint project by University of Vienna, ISTA, and TU Wien. Funded by WWTF." />
+  <style>
+    :root{
+      --bg:#ffffff; --ink:#0f172a; --muted:#475569; --accent:#1d4ed8; --ring:#e2e8f0; --chip:#f1f5f9; --card:#ffffff; --brand:#0ea5e9;
+      --shadow:0 8px 30px rgba(2,6,23,.08);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+    a{color:var(--accent)}
+    .wrap{max-width:1200px;margin:0 auto;padding:clamp(16px,2vw,24px)}
+
+    /* Header & Nav */
+    header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--ring);z-index:50}
+    .top{display:flex;align-items:center;gap:16px}
+    .logos{display:flex;gap:16px;align-items:center}
+    .logos img{height:34px;width:auto}
+    nav{margin-left:auto;display:flex;flex-wrap:wrap;gap:6px}
+    .tab{appearance:none;border:1px solid var(--ring);background:#fff;border-radius:999px;padding:8px 12px;font-weight:700;cursor:pointer}
+    .tab[aria-current="page"]{background:var(--chip)}
+
+    /* Hero */
+    .hero{padding:28px 0 16px}
+    .title{font-size:clamp(28px,4.6vw,46px);line-height:1.12;margin:8px 0 8px}
+    .subtitle{color:var(--muted);margin:0 0 8px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+    .chip{background:var(--chip);border:1px solid var(--ring);padding:6px 10px;border-radius:999px;font-weight:600}
+
+    /* Layout */
+    .grid{display:grid;gap:20px;grid-template-columns:1fr;}
+    .cols{display:grid;gap:20px;grid-template-columns:2fr 1fr}
+    @media (max-width: 980px){.cols{grid-template-columns:1fr}}
+    .card{border:1px solid var(--ring);border-radius:16px;background:var(--card);padding:18px;box-shadow:var(--shadow)}
+    h2{font-size:clamp(20px,3vw,28px);margin:0 0 10px}
+
+    /* PIs */
+    .tri{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+    @media (max-width:980px){.tri{grid-template-columns:1fr}}
+    .pi{display:flex;flex-direction:column;gap:4px}
+    .pi b{font-size:18px}
+    .pi small{color:var(--muted)}
+
+    /* Positions */
+    .posgrid{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+    @media (max-width:980px){.posgrid{grid-template-columns:1fr}}
+    .badge{display:inline-block;font-weight:800;font-size:12px;padding:4px 8px;border-radius:999px;background:#ecfeff;border:1px solid #bae6fd}
+
+    /* Funding */
+    .fund{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#f8fafc;border:1px solid var(--ring);border-radius:12px;padding:12px 14px}
+    .fund img{height:28px;width:auto}
+
+    footer{margin:28px 0 12px;color:var(--muted);text-align:center}
+
+    /* Section routing */
+    section[hidden]{display:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <div class="logos" aria-label="Participating institutions">
+        <img src="univie-logo.png" alt="University of Vienna" onerror="this.style.display='none'"/>
+        <img src="tuw-logo.png" alt="TU Wien" onerror="this.style.display='none'"/>
+        <img src="ista-logo.png" alt="ISTA" onerror="this.style.display='none'"/>
+      </div>
+      <nav aria-label="Primary">
+        <button class="tab" data-route="#overview" aria-current="page">Overview</button>
+        <button class="tab" data-route="#team">Team</button>
+        <button class="tab" data-route="#positions">Open Positions</button>
+        <button class="tab" data-route="#objectives">Objectives</button>
+        <button class="tab" data-route="#contact">Contact</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="overview">
+      <div class="hero">
+        <p class="chips">
+          <span class="chip">Project ID: <b>ICT25‑081</b></span>
+          <span class="chip">Duration: <b>48 months</b></span>
+          <span class="chip">Funding: <b>€878,848</b></span>
+        </p>
+        <h1 class="title">FARCry — Foundations & Applications of Resource‑Restricted Cryptography</h1>
+        <p class="subtitle">A joint project exploring cryptographic primitives where security or privacy relies on bounded <i>work, time,</i> or <i>space</i>, with a special focus on privacy‑enhancing applications.</p>
+        <div class="chips" aria-label="Keywords">
+          <span class="chip">cryptography</span>
+          <span class="chip">privacy</span>
+          <span class="chip">VDFs & PoSW</span>
+          <span class="chip">proofs of space</span>
+          <span class="chip">memory‑hard functions</span>
+        </div>
+      </div>
+
+      <div class="cols">
+        <article class="card">
+          <h2>Lay summary</h2>
+          <p>Resource‑restricted cryptography (RRC) studies schemes that are secure unless an adversary spends significant <b>work, time, or storage</b>. Beyond uses like Proof‑of‑Work or memory‑hard password hashing, FARCry develops <b>new foundations and primitives</b>—with applications to <b>privacy</b> (e.g., deniability, unlinkability), Sybil‑resistance, and privacy‑preserving contact tracing.</p>
+        </article>
+        <aside class="card">
+          <h2>At a glance</h2>
+          <ul>
+            <li><b>Acronym:</b> FARCry</li>
+            <li><b>Project ID:</b> ICT25‑081</li>
+            <li><b>Duration:</b> 48 months</li>
+            <li><b>Requested funding:</b> €878,848</li>
+            <li><b>Disciplines:</b> Cryptology • IT Security • TCS</li>
+          </ul>
+        </aside>
+      </div>
+
+      <div class="card" style="margin-top:16px">
+        <div class="fund">
+          <div>
+            <strong>Funded by the Vienna Science and Technology Fund (WWTF)</strong> — ICT 2025 call, Grant <b>ICT25‑081</b>.
+          </div>
+          <img src="wwtf-logo.png" alt="WWTF" onerror="this.style.display='none'"/>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" hidden>
+      <div class="card">
+        <h2>Principal Investigators</h2>
+        <div class="tri">
+          <div class="pi card">
+            <b>Ass.-Prof. Karen Azari</b>
+            <small>University of Vienna — Faculty of Computer Science</small>
+            <a href="mailto:karen.azari@univie.ac.at">karen.azari@univie.ac.at</a>
+          </div>
+          <div class="pi card">
+            <b>Prof. Krzysztof Pietrzak</b>
+            <small>Institute of Science and Technology Austria (ISTA)</small>
+            <a href="mailto:krzpie@gmail.com">krzpie@gmail.com</a>
+          </div>
+          <div class="pi card">
+            <b>Prof. Dominique Schröder</b>
+            <small>TU Wien</small>
+            <a href="mailto:dominique.schroeder@tuwien.ac.at">dominique.schroeder@tuwien.ac.at</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid" style="margin-top:16px">
+        <div class="card">
+          <h2>Collaborators & students</h2>
+          <p>To be updated. If you are interested in joining as a PhD student, see <a href="#positions" data-route="#positions">Open Positions</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="positions" hidden>
+      <div class="card">
+        <h2>Open Positions — PhD Opportunities</h2>
+        <p class="subtitle">All three PIs are actively looking for <b>PhD students</b>. Strong candidates with interests in cryptography, privacy, verifiable computation, resource‑bounded security (work/space/time), and related areas are encouraged to reach out <b>directly</b> to the respective PI.</p>
+      </div>
+      <div class="posgrid" style="margin-top:16px">
+        <div class="card">
+          <div class="badge" aria-label="position type">PhD</div>
+          <h3 style="margin:8px 0 6px">University of Vienna — with Ass.-Prof. Karen Azari</h3>
+          <p>Topics include privacy‑enhancing cryptography, deniable communication, and foundational aspects of resource‑restricted cryptography.</p>
+          <p><a href="mailto:karen.azari@univie.ac.at">Contact Karen Azari</a></p>
+        </div>
+        <div class="card">
+          <div class="badge">PhD</div>
+          <h3 style="margin:8px 0 6px">ISTA — with Prof. Krzysztof Pietrzak</h3>
+          <p>Topics include VDFs, proofs of space/work, memory‑hard functions, and cryptographic protocols leveraging time/space resources.</p>
+          <p><a href="mailto:krzpie@gmail.com">Contact Krzysztof Pietrzak</a></p>
+        </div>
+        <div class="card">
+          <div class="badge">PhD</div>
+          <h3 style="margin:8px 0 6px">TU Wien — with Prof. Dominique Schröder</h3>
+          <p>Topics include provable security, verifiable computation, and applying RRC principles in real‑world systems.</p>
+          <p><a href="mailto:dominique.schroeder@tuwien.ac.at">Contact Dominique Schröder</a></p>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <p>Application materials typically include a CV, transcripts, and a short statement of research interests. Please email the PI directly; if unsure where to apply, contact any PI and we will route your inquiry.</p>
+      </div>
+    </section>
+
+    <section id="objectives" hidden>
+      <div class="card">
+        <h2>Objectives</h2>
+        <ol>
+          <li><b>Foundations:</b> minimal assumptions; relations between work/space/time; idealized models for space.</li>
+          <li><b>New primitives:</b> space‑analogues of timed primitives; efficient space‑locks; multi‑user settings.</li>
+          <li><b>Applications:</b> privacy in messaging (deniability), Sybil‑resistance aligned with storage, and contact‑tracing protocols.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" hidden>
+      <div class="card">
+        <h2>Contact</h2>
+        <div class="tri">
+          <div>
+            <h3>Karen Azari — University of Vienna</h3>
+            <p><a href="mailto:karen.azari@univie.ac.at">karen.azari@univie.ac.at</a></p>
+          </div>
+          <div>
+            <h3>Krzysztof Pietrzak — ISTA</h3>
+            <p><a href="mailto:krzpie@gmail.com">krzpie@gmail.com</a></p>
+          </div>
+          <div>
+            <h3>Dominique Schröder — TU Wien</h3>
+            <p><a href="mailto:dominique.schroeder@tuwien.ac.at">dominique.schroeder@tuwien.ac.at</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> FARCry — University of Vienna • ISTA • TU Wien. Funded by WWTF.
+    </footer>
+  </main>
+
+  <script>
+    // Simple hash router for sub‑pages
+    const routes=["#overview","#team","#positions","#objectives","#contact"];
+    function show(hash){
+      const h=routes.includes(hash)?hash:"#overview";
+      routes.forEach(id=>{
+        const el=document.querySelector(id); if(!el) return; el.hidden = (id!==h);
+      });
+      document.querySelectorAll('.tab').forEach(btn=>{
+        btn.setAttribute('aria-current', btn.dataset.route===h? 'page':'false');
+      });
+    }
+    document.querySelectorAll('.tab,[data-route]').forEach(el=>{
+      el.addEventListener('click', (e)=>{ const r=e.currentTarget.getAttribute('data-route'); if(r){location.hash=r;}});
+    });
+    window.addEventListener('hashchange', ()=>show(location.hash));
+    show(location.hash);
+
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
